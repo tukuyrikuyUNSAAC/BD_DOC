@@ -25,11 +25,11 @@ La primera celda instala la dependencia necesaria (`pip install phe`).
 
 ## Contenido del repositorio
 
-| Carpeta | Descripción |
-|---|---|
-| `informe/` | Informe en LaTeX (`.tex`) y su versión compilada (`.pdf`). |
-| `presentacion/` | Presentación en LaTeX/Beamer (`.tex`) y su versión compilada (`.pdf`). |
-| `codigo/` | Cuaderno de la demo (`.ipynb`) con la búsqueda cifrada y la suma homomórfica. |
+| Elemento | Descripción | Acceso |
+|---|---|---|
+| Informe | Revisión sistemática y aplicación a la gestión tributaria municipal | [Abrir PDF](informe.pdf) |
+| Presentación | Diapositivas de la exposición | [Abrir PDF](expo.pdf) |
+| Demo en Python | Búsqueda cifrada y suma homomórfica con Paillier | [Abrir en Colab](https://colab.research.google.com/drive/1XYlndEv3VIOvM_Yj3FSY0TIf1cLpgM9y?usp=sharing) |
 
 ## ¿De qué trata la demo?
 
