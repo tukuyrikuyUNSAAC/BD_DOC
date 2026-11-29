@@ -41,6 +41,3 @@ Un prototipo en Python que simula una oficina tributaria municipal con un servid
 
 Biblioteca utilizada: [`phe`](https://github.com/data61/python-paillier) (Python Paillier Homomorphic Encryption).
 
-## Compilar los documentos LaTeX
-
-Subir los archivos `.tex` a [Overleaf](https://www.overleaf.com) y compilar con **pdfLaTeX**. No requieren archivos adicionales.
