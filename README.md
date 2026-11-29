@@ -13,7 +13,7 @@ Doctorado en Ciencias de la Computación — Escuela de Posgrado, Universidad Na
 
 ## Demo interactiva
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1XYlndEv3VIOvM_Yj3FSY0TIf1cLpgM9y?usp=sharing)
+
 
 El cuaderno está compartido en **modo lectura**. Para ejecutarlo o modificarlo:
 
@@ -29,7 +29,7 @@ La primera celda instala la dependencia necesaria (`pip install phe`).
 |---|---|---|
 | Informe | Revisión sistemática y aplicación a la gestión tributaria municipal | [Abrir PDF](informe.pdf) |
 | Presentación | Diapositivas de la exposición | [Abrir PDF](expo.pdf) |
-| Demo en Python | Búsqueda cifrada y suma homomórfica con Paillier | [Abrir en Colab](https://colab.research.google.com/drive/1XYlndEv3VIOvM_Yj3FSY0TIf1cLpgM9y?usp=sharing) |
+| Demo en Python | Búsqueda cifrada y suma homomórfica con Paillier | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1XYlndEv3VIOvM_Yj3FSY0TIf1cLpgM9y?usp=sharing) |
 
 ## ¿De qué trata la demo?
 
